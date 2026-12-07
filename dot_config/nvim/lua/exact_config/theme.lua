@@ -1,9 +1,10 @@
 local local_themes = {
 	alacritty = true,
+	["grok-build"] = true,
 }
 
 local M = {
-	name = "alacritty",
+	name = "grok-build",
 }
 
 function M.apply_local()

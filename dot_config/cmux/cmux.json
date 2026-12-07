@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/manaflow-ai/cmux/main/web/data/cmux.schema.json",
   "schemaVersion": 1,
   "app": {
-    "appearance": "dark",
+    "appearance": "system",
     "preferredEditor": "\"$HOME/.config/cmux/open-in-neovim\""
   },
   "fileExplorer": {
@@ -13,21 +13,20 @@
   },
   "workspaceColors": {
     "indicatorStyle": "leftRail",
-    "selectionColor": "#333333",
-    "notificationBadgeColor": "#f4bf75",
+    "notificationBadgeColor": "#905300",
     "colors": {
-      "Red": "#ac4242",
-      "Bright Red": "#c55555",
-      "Green": "#90a959",
-      "Bright Green": "#aac474",
-      "Yellow": "#f4bf75",
-      "Bright Yellow": "#feca88",
-      "Blue": "#6a9fb5",
-      "Bright Blue": "#82b8c8",
-      "Magenta": "#aa759f",
-      "Bright Magenta": "#c28cb8",
-      "Cyan": "#75b5aa",
-      "Bright Cyan": "#93d3c3"
+      "Red": "#ad1f2a",
+      "Bright Red": "#cd2834",
+      "Green": "#00723e",
+      "Bright Green": "#00854a",
+      "Yellow": "#905300",
+      "Bright Yellow": "#aa6300",
+      "Blue": "#085ab2",
+      "Bright Blue": "#0b6dd3",
+      "Magenta": "#881551",
+      "Bright Magenta": "#c62378",
+      "Cyan": "#007062",
+      "Bright Cyan": "#008273"
     }
   }
 }

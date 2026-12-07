@@ -3,13 +3,12 @@
 adjust-cell-height          = 2
 cursor-style                = block
 font-family                 = Berkeley Mono
-font-feature                = -calt, -dlig,iga
+font-feature                = -calt, -dlig, -liga
 font-size                   = 14
 link-url                    = true
 mouse-hide-while-typing     = true
 shell-integration-features  = true
-split-divider-color         = #333333
-theme                       = alacritty
+theme                       = light:Grok Build Light,dark:Grok Build Dark
 window-padding-balance      = true
 window-save-state           = always
 window-show-tab-bar         = always
