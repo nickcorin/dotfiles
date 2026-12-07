@@ -11,7 +11,6 @@ g.netrw_winsize = 20 -- Sets the initial size of new netrw windows.
 -- Set options.
 local opt = vim.opt
 
-opt.background = "dark" -- Use the dark variant of colorschemes.
 opt.breakindent = true
 opt.clipboard = vim.env.SSH_TTY and "" or "unnamedplus" -- Sync with system clipboard.
 opt.colorcolumn = "120"
